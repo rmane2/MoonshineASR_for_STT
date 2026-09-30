@@ -1,0 +1,51 @@
+# Python virtual environments
+.MoonshineASR_venv/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated logs
+logs/*
+!logs/.gitkeep
+
+# Generated audio
+audio/*
+!audio/.gitkeep
+
+# Downloaded/local Moonshine models
+models/moonshine/*
+!models/moonshine/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# Other IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
